@@ -49,4 +49,11 @@ docker run --name jenkins-blueocean --restart=on-failure --detach \
 ```
 > https://www.jenkins.io/doc/book/installing/docker/#setup-wizard
 
+```
 Browse to http://localhost:8080
+
+docker container exec -it jenkins-blueocean bash
+cat /var/jenkins_home/secrets/initialAdminPassword
+
+```
+Finish the rest of setup. Enjoy!
