@@ -1,10 +1,9 @@
 Welcome to the devpos-essential wiki!
 
-1. Experience with configuration management tools: Puppet, Chef.
-2. Ansible/Jenkins
-3. Webapp in docker/EKS
-
-
+1. Setup jenkin in docker 
+2. Create pipeline
+3. Experience with configuration management tools: Puppet, Chef.
+4. Webapp in docker/EKS
 
 Docker with Jenkins:
 > https://www.jenkins.io/doc/book/installing/docker/
