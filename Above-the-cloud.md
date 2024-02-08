@@ -15,6 +15,12 @@ provider "docker" {
   host = "unix:///Users/hwchan/.docker/run/docker.sock"
 }
 ```
+### [lab01](https://github.com/omerbsezer/Fast-Terraform/blob/main/LAB01-Terraform-Docker-Without-Cloud.md)
+
+```
+TBD
+```
+
 
 ## Setup K8s cluster with 1 node
 ## Run a pod with a simple spring boot web page
