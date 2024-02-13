@@ -27,12 +27,17 @@ provider "docker" {
   host = "unix:///Users/hwchan/.docker/run/docker.sock"
 }
 
+
 resource "docker_image" "windows" {
   # name         = "mcr.microsoft.com/powershell:lts-windowsservercore-1809"
-  name         = "mcr.microsoft.com/powershell:latest"
+  # name         = "mcr.microsoft.com/powershell:preview"
+  name 	       = "mcr.microsoft.com/powershell:ubuntu-jammy"
   keep_locally = true
 }
 
+# unable to terraform apply
+
+docker: Error response from daemon: failed to create shim task: OCI runtime create failed: runc create failed: unable to start container process: exec: "powershell": executable file not found in $PATH: unknown.
 
 
 ```
