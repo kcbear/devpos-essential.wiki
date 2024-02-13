@@ -41,7 +41,52 @@ docker: Error response from daemon: failed to create shim task: OCI runtime crea
 
 
 ```
+### [Lab02](https://github.com/omerbsezer/Fast-Terraform/blob/main/LAB02-Resources-Basic-EC2.md)
+```
+provider "aws" { 
+        # region = "eu-central-1"
+        region = "ap-southeast-2"
+}
 
+```
+```
+data "aws_ami" "ubuntu" {
+  most_recent = true
+
+  filter {
+    name   = "name"
+    values = ["ubuntu/images/hvm-ssd/ubuntu-jammy-22.04-amd64-server-*"]
+  }
+
+  filter {
+    name   = "virtualization-type"
+    values = ["hvm"]
+  }
+
+  owners = ["099720109477"] # Canonical
+}
+
+resource "aws_instance" "web" {
+  ami           = data.aws_ami.ubuntu.id
+  instance_type = "t3.micro"
+
+  tags = {
+    Name = "HelloWorld"
+  }
+}
+```
+
+```
+╷
+│ Error: creating EC2 Instance: InvalidAMIID.NotFound: The image id '[ami-0d1ddd83282187d18]' does not exist
+│ 	status code: 400, request id: 2c5ac614-9be8-43b5-bc60-6ba3d1d19c51
+
+```
+
+### [Lab03](https://github.com/omerbsezer/Fast-Terraform/blob/main/LAB03-Variables-Locals-Output-EC2.md)
+```
+TBD
+```
 
 ## Setup K8s cluster with 1 node
 ## Run a pod with a simple spring boot web page
