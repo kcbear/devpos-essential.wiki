@@ -20,7 +20,21 @@ provider "docker" {
 ### [lab01](https://github.com/omerbsezer/Fast-Terraform/blob/main/LAB01-Terraform-Docker-Without-Cloud.md)
 
 ```
-TBD
+Find out the image: https://hub.docker.com/_/microsoft-powershell
+
+provider "docker" {
+  # host    =  "npipe:////.//pipe//docker_engine"
+  host = "unix:///Users/hwchan/.docker/run/docker.sock"
+}
+
+resource "docker_image" "windows" {
+  # name         = "mcr.microsoft.com/powershell:lts-windowsservercore-1809"
+  name         = "mcr.microsoft.com/powershell:latest"
+  keep_locally = true
+}
+
+
+
 ```
 
 
