@@ -2,6 +2,8 @@
 https://www.reddit.com/r/aws/comments/12yh7fh/fastterraform_terraform_tutorial_handson_labs_and/
 https://github.com/omerbsezer/Fast-Terraform
 
+## to run docker, open -a docker
+
 ### [lab00](https://github.com/omerbsezer/Fast-Terraform/blob/main/LAB00-Terraform-Install-AWS-Configuration.md) 
 1. amend docker provider and point to corresponding docker.sock in main.tf 
 ```
