@@ -84,8 +84,36 @@ resource "aws_instance" "web" {
 ```
 
 ### [Lab03](https://github.com/omerbsezer/Fast-Terraform/blob/main/LAB03-Variables-Locals-Output-EC2.md)
+Create variables.tf
 ```
-TBD
+variable "location" {
+    type = string
+    description = "The project region"
+    # default = "eu-central-1"
+    default = "ap-southeast-2"
+}
+
+variable  "availability_zone" {
+    type = string
+    description = "The project availability zone"
+    # default = "eu-central-1c"
+    default = "ap-southeast-2a"
+}
+
+ # location          =   "eu-central-1"
+ # availability_zone =   "eu-central-1c"
+ location          =   "ap-southeast-2"
+ availability_zone =   "ap-southeast-2a"
+
+# ami               =   "ami-0e067cc8a2b58de59" # Ubuntu 20.04 eu-central-1 Frankfurt
+ ami               =   "ami-0d6f74b9139d26bf1"
+
+```
+```
+
+In decimal notation, the first two octets (10.0) represent the network, and the third and fourth octets (0.0) are available for host addresses. This allows for a total of 2^16 (or 65,536) unique host addresses within this subnet.
+
+IP address range "10.0.0.0/16" encompasses all IP addresses from 10.0.0.0 to 10.0.255.255. This is a large address space that can be further subdivided into smaller subnets as needed for organizing and managing resources within an AWS Virtual Private Cloud (VPC).
 ```
 
 ## Setup K8s cluster with 1 node
