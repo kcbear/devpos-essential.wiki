@@ -116,6 +116,12 @@ In decimal notation, the first two octets (10.0) represent the network, and the 
 IP address range "10.0.0.0/16" encompasses all IP addresses from 10.0.0.0 to 10.0.255.255. This is a large address space that can be further subdivided into smaller subnets as needed for organizing and managing resources within an AWS Virtual Private Cloud (VPC).
 ```
 
+### [Lab04](https://github.com/omerbsezer/Fast-Terraform/blob/main/LAB04-Meta-Arguments-IAM-User-Group-Policy.md)
+```
+TBD
+```
+
+
 ## Setup K8s cluster with 1 node
 ## Run a pod with a simple spring boot web page
 ## ingress controller, etc
