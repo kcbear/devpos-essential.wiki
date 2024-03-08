@@ -139,6 +139,34 @@ resource "aws_iam_policy" "admin_policy" {
 
 ```
 
+### [Lab05](https://github.com/omerbsezer/Fast-Terraform/blob/main/LAB05-Dynamic-Blocks-Security-Groups-EC2.md)
+```
+TBD
+```
+### [Lab06]
+```
+TBD
+```
+### [Lab07]
+```
+TBD
+```
+### [Lab08]
+```
+TBD
+```
+### [Lab09]
+```
+TBD
+```
+### [Lab10]
+```
+TBD
+```
+### [Lab11]
+```
+TBD
+```
 
 ## Setup K8s cluster with 1 node
 ## Run a pod with a simple spring boot web page
