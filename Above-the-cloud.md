@@ -84,6 +84,14 @@ resource "aws_instance" "web" {
 ```
 
 ### [Lab03](https://github.com/omerbsezer/Fast-Terraform/blob/main/LAB03-Variables-Locals-Output-EC2.md)
+summary
+```
+'var.xxxxx per the definition' of a variable "xxxxx"
+'data.aws_iam_policy_document.admin_policy.json' per the definition of a data "aws_iam_policy_document" "admin_policy"  (with nested content)
+
+
+```
+
 Create variables.tf
 ```
 variable "location" {
@@ -117,8 +125,18 @@ IP address range "10.0.0.0/16" encompasses all IP addresses from 10.0.0.0 to 10.
 ```
 
 ### [Lab04](https://github.com/omerbsezer/Fast-Terraform/blob/main/LAB04-Meta-Arguments-IAM-User-Group-Policy.md)
+resource group - user - policy
+count = length(var.user_names) vs for_each = var.user_names
+
 ```
-TBD
+data "aws_iam_policy_document"  as a json for 'embedding' inside an aws_iam_policy
+e.g.
+resource "aws_iam_policy" "admin_policy" {
+  name        = "admin-policy"
+  description = "Admin policy"
+  policy      = data.aws_iam_policy_document.admin_policy.json
+}
+
 ```
 
 
