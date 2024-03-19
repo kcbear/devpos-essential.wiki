@@ -205,7 +205,22 @@ resource "aws_security_group" "main" {
 ```
 ### [Lab06]
 ```
-TBD
+use Data Source to fetch/retrieve data (existed resource information) from AWS
+
+
+# filter/select the existed instances
+# depends_on if aws_instance.instance is created
+
+data "aws_instance" "data_instance" {
+    filter {
+      name = "tag:Name"
+      values = ["Basic Instance"]
+    }
+
+    depends_on = [
+      aws_instance.instance
+    ]
+} 
 ```
 ### [Lab07]
 ```
