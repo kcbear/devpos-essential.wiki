@@ -141,7 +141,34 @@ resource "aws_iam_policy" "admin_policy" {
 
 ### [Lab05](https://github.com/omerbsezer/Fast-Terraform/blob/main/LAB05-Dynamic-Blocks-Security-Groups-EC2.md)
 ```
-TBD
+
+aws_instance.ubuntu2204: Creating...
+╷
+│ Error: creating EC2 Instance: InvalidKeyPair.NotFound: The key pair 'testkey' does not exist
+│ 	status code: 400, request id: 511723fe-c0df-4aff-ae3f-e89cd28da0fe
+│ 
+│   with aws_instance.ubuntu2204,
+│   on main.tf line 99, in resource "aws_instance" "ubuntu2204":
+│   99: resource "aws_instance" "ubuntu2204" {
+│ 
+
+
+what is key_name?
+
+SSH Authentication:
+When you create an EC2 instance, you can associate it with an existing EC2 key pair. This key pair is typically used for SSH authentication when connecting to the instance from your local machine or another server. The public key of the key pair is added to the EC2 instance, allowing you to authenticate using the corresponding private key.
+
+Access Control:
+The key pair serves as a form of access control to your EC2 instances. Without the private key that corresponds to the key pair associated with an instance, users cannot SSH into the instance. This helps secure your instances by limiting access to authorized users who possess the private key.
+
+Terraform Configuration:
+In Terraform, the key_name attribute is specified within the aws_instance resource block to indicate the name of the existing key pair that should be associated with the EC2 instance being created or managed by Terraform. Terraform uses this information to configure the EC2 instance with the correct key pair during provisioning.
+
+To create a key pair
+
+![image](https://github.com/kcbear/devpos-essential/assets/26342445/6c188d53-108a-4d24-bb4a-57d905159c20)
+
+
 ```
 ### [Lab06]
 ```
