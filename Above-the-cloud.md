@@ -164,12 +164,11 @@ The key pair serves as a form of access control to your EC2 instances. Without t
 Terraform Configuration:
 In Terraform, the key_name attribute is specified within the aws_instance resource block to indicate the name of the existing key pair that should be associated with the EC2 instance being created or managed by Terraform. Terraform uses this information to configure the EC2 instance with the correct key pair during provisioning.
 
-To create a key pair
-
-![image](https://github.com/kcbear/devpos-essential/assets/26342445/6c188d53-108a-4d24-bb4a-57d905159c20)
-
-
 ```
+To create a key pair
+![image](https://github.com/kcbear/devpos-essential/assets/26342445/fe45998c-6c22-47fe-8188-93114c83fff6)
+
+
 ### [Lab06]
 ```
 TBD
